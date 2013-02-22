@@ -100,7 +100,7 @@ Uses Python `eval()`.
 
 **P**
 
-**r, &lt;chart&gt;**
+**r**, &lt;char&gt;
 
 &lt;count&gt; **&lt;**
 
@@ -110,7 +110,7 @@ Uses Python `eval()`.
 
 &lt;count&gt; **&gt;&gt;**
 
-**z, eenter**
+**z, &lt;enter&gt;**
 
 **zz**
 
