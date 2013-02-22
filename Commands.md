@@ -1,5 +1,4 @@
-Motions
-=======
+## Motions
 
 
 <count> **h**; **j**; **k**; **l** (NORMAL + VISUAL)
@@ -7,8 +6,7 @@ Motions
 <count> **H**; **L**; **M** (NORMAL)
 
 
-Actions
-=======
+## Actions
 
 **R** (NORMAL MODE => REPLACE MODE)
 
