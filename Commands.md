@@ -12,35 +12,35 @@
 
 &lt;count&gt; **T**, &lt;char&gt;
 
-ccount **,** and **;**
+&lt;count&gt; **,** and **;**
 
 **/**
 
-ccount \*
+&lt;count&gt; \*
 
-ccount **^**
+&lt;count&gt; **^**
 
-ccount **\_**
+&lt;count&gt; **\_**
 
-ccount **$**
+&lt;count&gt; **$**
 
-ccount **0**
+&lt;count&gt; **0**
 
-ccount **w**
+&lt;count&gt; **w**
 
-ccount **e**
+&lt;count&gt; **e**
 
-ccount **b**
+&lt;count&gt; **b**
 
-ccount **W**
+&lt;count&gt; **W**
 
-ccount **E**
+&lt;count&gt; **E**
 
-ccount **B**
+&lt;count&gt; **B**
 
-ccount **G** (with and without count)
+&lt;count&gt; **G** (with and without count)
 
-ccount **%** (with and without count)
+&lt;count&gt; **%** (with and without count)
 
 **gg**
 
@@ -100,15 +100,15 @@ Uses Python `eval()`.
 
 **P**
 
-**r, cchar**
+**r, &lt;chart&gt;**
 
-ccount **&lt;**
+&lt;count&gt; **&lt;**
 
-ccount **&gt;**
+&lt;count&gt; **&gt;**
 
-ccount **&lt;&lt;**
+&lt;count&gt; **&lt;&lt;**
 
-ccount **&gt;&gt;**
+&lt;count&gt; **&gt;&gt;**
 
 **z, eenter**
 
