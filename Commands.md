@@ -1,9 +1,9 @@
 ## Motions
 
 
-<count> **h**; **j**; **k**; **l** (NORMAL + VISUAL)
+&amp;count&amp; **h**; **j**; **k**; **l** (NORMAL + VISUAL)
 
-<count> **H**; **L**; **M** (NORMAL)
+&amp;count&amp; **H**; **L**; **M** (NORMAL)
 
 
 ## Actions
@@ -12,4 +12,4 @@
 
 **ctrl+r, =** (enter expression)
 
-Uses Python ``eval()``.
+Uses Python `eval()`.
