@@ -13,7 +13,7 @@
 
 &lt;count&gt; **T**, &lt;char&gt;
 
-*****
+**\***
 
 
 ## Actions
