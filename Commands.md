@@ -54,11 +54,9 @@
 
 **V** (NORMAL)
 
-**R** (NORMAL MODE => REPLACE MODE)
+**R** (NORMAL)
 
-**ctrl+r, =** (enter expression)
-
-Uses Python `eval()`.
+**ctrl+r, =** (enter expression; uses Python `eval()`)
 
 &lt;count&gt; **i** (repeat insert mode)
 
