@@ -1,4 +1,3 @@
-=======
 Motions
 =======
 
@@ -8,7 +7,6 @@ Motions
 <count> **H**; **L**; **M** (NORMAL)
 
 
-=======
 Actions
 =======
 
