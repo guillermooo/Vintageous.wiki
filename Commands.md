@@ -46,6 +46,14 @@
 
 ## Actions
 
+**&lt;Esc&gt;**
+
+**i** (NORMAL)
+
+**v** (NORMAL)
+
+**V** (NORMAL)
+
 **R** (NORMAL MODE => REPLACE MODE)
 
 **ctrl+r, =** (enter expression)
