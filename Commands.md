@@ -12,26 +12,37 @@
 
 &lt;count&gt; **T**, &lt;char&gt;
 
-\*
+ccount **,** and **;**
 
-**^**
+**/**
 
-**\_**
+ccount \*
 
-**$**
+ccount **^**
 
-**w**
+ccount **\_**
 
-**e**
+ccount **$**
 
-**b**
+ccount **0**
 
-**W**
+ccount **w**
 
-**E**
+ccount **e**
 
-**B**
+ccount **b**
 
+ccount **W**
+
+ccount **E**
+
+ccount **B**
+
+ccount **G** (with and without count)
+
+ccount **%** (with and without count)
+
+**gg**
 
 ## Actions
 
@@ -47,3 +58,64 @@ Uses Python `eval()`.
 
 &lt;count&gt; **X**
 
+**.**
+
+**u**
+
+**d**
+
+**D**
+
+**s**
+
+**S**
+
+**c**
+
+**C**
+
+**dd**
+
+**ss**
+
+**CC**
+
+**o**
+
+**O**
+
+**J**
+
+**gu**
+
+**gU**
+
+**y**
+
+**yy**
+
+**Y**
+
+**p**
+
+**P**
+
+**r, cchar**
+
+ccount **&lt;**
+
+ccount **&gt;**
+
+ccount **&lt;&lt;**
+
+ccount **&gt;&gt;**
+
+**z, eenter**
+
+**zz**
+
+**z-**
+
+**zb**
+
+**zt**
