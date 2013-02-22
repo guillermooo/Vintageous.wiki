@@ -1,6 +1,5 @@
 ## Motions
 
-
 &lt;count&gt; **h**; **j**; **k**; **l** (NORMAL + VISUAL)
 
 &lt;count&gt; **H**; **L**; **M** (NORMAL)
@@ -13,7 +12,25 @@
 
 &lt;count&gt; **T**, &lt;char&gt;
 
-**\***
+\*
+
+**^**
+
+**\_**
+
+**$**
+
+**w**
+
+**e**
+
+**b**
+
+**W**
+
+**E**
+
+**B**
 
 
 ## Actions
