@@ -102,13 +102,13 @@ Uses Python `eval()`.
 
 **r**, &lt;char&gt;
 
-&lt;count&gt; **&lt;**
+&lt;count&gt; **&lt;** (VISUAL)
 
-&lt;count&gt; **&gt;**
+&lt;count&gt; **&gt;** (VISUAL)
 
-&lt;count&gt; **&lt;&lt;**
+&lt;count&gt; **&lt;&lt;** (NORMAL)
 
-&lt;count&gt; **&gt;&gt;**
+&lt;count&gt; **&gt;&gt;** (NORMAL)
 
 **z, &lt;enter&gt;**
 
