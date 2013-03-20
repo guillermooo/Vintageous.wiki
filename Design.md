@@ -24,17 +24,17 @@ The current design has three core components:
 
 At a very high level, this is the life-cycle of a command starting from a clean state:
 
-1. User presses `d` (to request Vim delete command).
+* User presses `d` (to request Vim delete command).
 
 VintageState captures this first piece of data in its .action property.
 
-2. User presses `2` (to request a count on the following motion).
+* User presses `2` (to request a count on the following motion).
 
 Vintage captures the count in its .count property.
 
 Note that after these two key presses, we still don't have a runnable command.
 
-3. User presses `w` (to request a 'move by words' motion).
+* User presses `w` (to request a 'move by words' motion).
 
 VintageState captures the motion in its .motion property.
 
