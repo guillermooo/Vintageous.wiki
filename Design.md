@@ -1,12 +1,12 @@
-= Design Overview =
+# Design Overview
 
 **THIS DOCUMENT IS A DRAFT**
 
-== Introduction ==
+## Introduction
 
 Vintageous provides a Vim emulation layer on top of the Sublime text api.
 
-== Vim commands in Vintageous ==
+## Vim commands in Vintageous
 
 Vintageous keeps collecting user input via key strokes until it builds a
 runnable command. When it has built a runnable command, it passes the data to
@@ -14,7 +14,7 @@ a different command. Collecting the input and running the data are the main
 tasks inside Vintageous, but there's other supporting steps we'll talk about
 later.
 
-== The three cornerstones ==
+## The three cornerstones
 
 The current design has three core components:
 
@@ -54,25 +54,25 @@ Therefore, a more accurate description of the program's flow is conceptually as 
 
 [key press: d] => SetAction('d') => [key press: 2] => ViPushDigit('2') => [key press: w] => SetAction('w') => ViRun(CmdData('d2w'))
 
-== How is 'd2w' translated to 'delete 2 words'? ==
+## How is 'd2w' translated to 'delete 2 words'?
 
 Parsing `VintageState`'s captured input is `VintageState.eval()`'s job.
 `.eval()` will create a `CmdData` instance and update it with parsed action
 and motion data. The motion and action parsers can be found in *vi/actions.py*
 and *vi/motions.py*, respectively.
 
-== How does Vintageous run a ready `CmdData` instance? ==
+## How does Vintageous run a ready `CmdData` instance?
 
 That's where `ViRun` comes in. It takes a `CmdData` instance (a dictionary
 subclass) and inspects its values to drive the running of the command.
 
-== Warning ==
+## Warning
 
 We've left out quite a few details, and Sublime Text imposes some rigid
 restrictions that Vintageous must work around. While the above should enable
 you to grasp the inner workings of Vintageous, it isn't the full story.
 
-== How do I implement a new command? ==
+## How do I implement a new command?
 
 Most commands are pretty straight-forward to implement in three steps:
 
