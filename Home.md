@@ -4,7 +4,7 @@
 
 ### How to Use
 
-* [[Select Mode|SelectMode]]
+* [[Select Mode|Select Mode]]
 
 ### Technical
 
