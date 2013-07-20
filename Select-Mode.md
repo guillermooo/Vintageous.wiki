@@ -9,6 +9,7 @@ Select mode is a non-standard mode that exposes a distinctive feature of Sublime
 | j               | Add selection                                             |
 | k               | Remove selection                                          |
 | l               | Skip current selection                                    |
+| A               | Select all instances                                      |
 
 ### Using Select Mode
 
