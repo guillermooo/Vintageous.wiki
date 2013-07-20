@@ -5,7 +5,7 @@ Select Mode is a non-standard mode that exposes a signature feature of Sublime T
 
 | Key Sequence    | Command                                                   |
 |-----------------|-----------------------------------------------------------|
-| gh              | Enter selection mode                                      |
+| gh              | Enter Select Mode                                         |
 | j               | Add selection                                             |
 | k               | Remove selection                                          |
 | l               | Skip current selection                                    |
