@@ -1,1 +1,1 @@
-You can run the test suites via the **Vintageous: Run Tests...** options in the Command Palette.
+You can run the test suites via the **Vintageous: Run Tests...** item in the Command Palette.
