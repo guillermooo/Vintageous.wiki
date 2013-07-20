@@ -9,3 +9,7 @@ Select Mode is a non-standard mode that exposes a signature feature of Sublime T
 | j               | Add selection                                             |
 | k               | Remove selection                                          |
 | l               | Skip current selection                                    |
+
+### Using Select Mode
+
+Select mode is unlike other modes in Vintageous. Once you've created visual selections with it, you can issue actions without changing modes. Vintageous will assume you are operating in visual mode. If you press *Esc* once, you will switch to Normal Mode, but the visual selections will remain. If you press *Esc* a second time, the visual selections will be collapsed, but multiple selections won't be destroyed. It takes three presses of *Esc* to collapse visual selections created in Select Mode and destroy the corresponding multiple carets. This behavior seems to be more useful than it looks like.
