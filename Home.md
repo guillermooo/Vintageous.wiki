@@ -1,6 +1,6 @@
 **THIS DOCUMENTATION IS A WORK IN PROGRESS.**
 
-# Index
+# Table of Contents
 
 ### How to Use
 
