@@ -1,6 +1,12 @@
-Welcome to the Vintageous wiki!
+**THIS DOCUMENTATION IS A WORK IN PROGRESS.**
 
-## **This documentation is a work in progress.**
+# Index
+
+### How to Use
+
+* [[Select Mode|SelectMode]]
+
+### Technical
 
 * [[Notes on the Design of Vintageous|Design]]
 * [[Running the Test Suite]]
