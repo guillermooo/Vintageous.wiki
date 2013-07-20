@@ -1,4 +1,4 @@
-Select mode is a non-standard mode that exposes a signature feature of Sublime Text: adding and subtracting selections.
+Select mode is a non-standard mode that exposes a distinctive feature of Sublime Text: adding and subtracting selections.
 
 ### Select Mode Commands
 
