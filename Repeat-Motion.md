@@ -1,4 +1,4 @@
-### Holding down a motion key like like 'j' does not repeat the motion
+### Holding down a motion key like 'j' does not repeat the motion
 
 This is a feature of OS X Lion.
 
