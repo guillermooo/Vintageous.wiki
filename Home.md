@@ -10,7 +10,7 @@
 
 #### OS X Lion
 
-* [[Holding down a motion key like like 'j' does not repeat the motion|Repeat Motion]]
+* [[Holding down a motion key like 'j' does not repeat the motion|Repeat Motion]]
 
 ### Technical
 
