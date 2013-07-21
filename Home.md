@@ -5,6 +5,7 @@
 ### How to Use
 
 * [[Select Mode|Select Mode]]
+* [[Plugins]]
 
 ### Troubleshooting
 
