@@ -1,4 +1,4 @@
-# How to use `j, j` in insert mode instead of `Esc`
+### How to use `j, j` in insert mode instead of `Esc`
 
 Add the following key binding to *Packages/User/Default.sublime-keymap*:
 
