@@ -5,7 +5,14 @@
 ### How to Use
 
 * [[Select Mode|Select Mode]]
+
+### Plugins
+
 * [[Plugins]]
+
+### Customization
+
+* [[How to use `j, j` instead of `Esc` in insert mode|Jjinsert]]
 
 ### Troubleshooting
 
