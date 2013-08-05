@@ -12,7 +12,7 @@
 
 ### Customization
 
-* [[How to use `j, j` instead of `Esc` in insert mode|Jjinsert]]
+* [[How to use 'j, j' instead of 'Esc' in insert mode|Jjinsert]]
 
 ### Troubleshooting
 
