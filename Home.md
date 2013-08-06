@@ -12,7 +12,7 @@
 
 ### Customization
 
-* [[How to use 'j, j' instead of 'Esc' in insert mode|Using jj instead of Esc]]
+* [[How to use 'jj' instead of 'Esc' in insert mode|Using jj instead of Esc]]
 
 ### Troubleshooting
 
