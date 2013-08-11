@@ -6,6 +6,7 @@
 
 * [[Select Mode|Select Mode]]
 * [[Virtual Current Directory|Current Directory]]
+* [[Command-line Keys|Command-line keys]
 
 ### Plugins
 
