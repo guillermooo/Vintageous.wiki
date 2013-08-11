@@ -5,6 +5,7 @@
 ### How to Use
 
 * [[Select Mode|Select Mode]]
+* [[Virtual Current Directory|Current Directory]]
 
 ### Plugins
 
