@@ -1,6 +1,7 @@
-|Key Binding | Function           |
-|------------|--------------------|
-|Ctrl+a      | Go to beginning.   |
-|Ctrl+a      | Go to end.         |
-|Ctrl+a      | Move right.        |
-|Ctrl+a      | Move left.         |
+|Key Binding | Function                        |
+|------------|---------------------------------|
+|Ctrl+a      | Go to beginning.                |
+|Ctrl+e      | Go to end.                      |
+|Ctrl+f      | Move right.                     |
+|Ctrl+b      | Move left.                      |
+|Ctrl+k      | Kill text to the right.         |
