@@ -4,7 +4,7 @@ To build the *Vintageous.sublime-package*, you can run the *builder.py* script
 like this:
 
 ```python
-./build.py
+./builder.py
 ```
 
 The resulting *.sublime-package* file can be found under *./dist*.

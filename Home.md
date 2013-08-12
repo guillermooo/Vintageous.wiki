@@ -26,3 +26,4 @@
 
 * [[Notes on the Design of Vintageous|Design]]
 * [[Running the Test Suite]]
+* [[Building from Source|Building]]
