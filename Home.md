@@ -15,6 +15,7 @@
 ### Customization
 
 * [[How to map 'jj' to 'Esc' in insert mode|Using jj instead of Esc]]
+* [[Command to Toggle Vintageous|Toggling Vintageous]]
 
 ### Troubleshooting
 
