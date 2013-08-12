@@ -23,8 +23,8 @@ class ToggleVintageous(sublime_plugin.WindowCommand):
 
 Then assign it a key binding, like this:
 
-´´´json
-	{ "keys": ["ctrl+k", "ctrl+o"], "command": "toggle_vintageous", "context": [{"key": "vi_is_cmdline", "operand": false}] },
-´´´
+```json
+	{ "keys": ["ctrl+k", "ctrl+o"], "command": "toggle_vintageous", "context": [{"key": "vi_is_cmdline", "operand": false}] }
+```
 
 This way, you'll be able to toggle Vintageous on and off easily.
