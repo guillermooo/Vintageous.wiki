@@ -10,4 +10,4 @@ like this:
 The resulting *.sublime-package* file can be found under *./dist*.
 
 Alternatively, you can run the build script as a build system by selecting
-**Tools | Build System | Debug (Vintageous)**.
+**Tools | Build System | Debug (Vintageous)** from the main menu.
