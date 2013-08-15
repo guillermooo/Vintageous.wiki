@@ -9,14 +9,14 @@
 * [[Command-line Movement Keys]]
 * [[Ctrl Key Bindings]]
 
-### Plugins
-
-* [[Plugins]]
-
 ### Customization
 
 * [[Mapping 'jj' to 'Esc' in Insert Mode|Using jj instead of Esc]]
 * [[Command to Toggle Vintageous|Toggling Vintageous]]
+
+### Plugins
+
+* [[Plugins]]
 
 ### Troubleshooting
 
