@@ -10,7 +10,7 @@
 
 ### OS X
 
-See Linux section
+See Linux section.
 
 ### All
 
