@@ -15,4 +15,4 @@ See Linux section
 ### All
 
 Alternatively, you can run the build script as a build system by selecting
-**Tools | Build System | Debug (Vintageous)** from the main menu.
+**Tools | Build System | Vintageous: Debug** from the main menu.
