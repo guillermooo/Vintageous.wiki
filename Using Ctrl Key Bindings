@@ -1,0 +1,5 @@
+Some key bindings prefixed with <kbd>Ctrl</kbd> are included in Vintageous and
+**disabled by default**.
+
+To enable these key bindings, set `vintageous_use_ctrl_keys` to `true` in
+your *Packages/User/Preferences.sublime-settings*.
