@@ -1,11 +1,18 @@
-To build the *Vintageous.sublime-package*, you can run the *builder.py* script
-like this:
+### Windows
 
-```python
-./builder.py
-```
+1. Run `.\bin\Build.ps1`
+2. Copy `.dist\Vintageous.sublime-package` to your `Installed Packages` folder
 
-The resulting *.sublime-package* file can be found under *./dist*.
+### Linux
+
+1. Run `./build.sh`
+2. Copy `.dist/Vintageous.sublime-package` to your `Installed Packages` folder
+
+### OS X
+
+See Linux section
+
+### All
 
 Alternatively, you can run the build script as a build system by selecting
 **Tools | Build System | Debug (Vintageous)** from the main menu.
