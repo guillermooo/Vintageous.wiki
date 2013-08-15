@@ -1,4 +1,4 @@
-### How to map `jj` to `Esc` in insert mode
+### How to map <kbd>jj</kbd> to <kbd>Esc</kbd> in insert mode
 
 Add the following key binding to *Packages/User/Default.sublime-keymap*:
 
