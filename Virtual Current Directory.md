@@ -1,5 +1,3 @@
-# Current Directory Management Under Vintageous
-
 Vintageous maintains a virtual current directory for the command-line. Commands interacting with
 the filesystem normally switch to the virtual current directory before executing.
 
