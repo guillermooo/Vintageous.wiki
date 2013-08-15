@@ -7,7 +7,7 @@
 * [[Select Mode|Select Mode]]
 * [[Virtual Current Directory]]
 * [[Command-line Movement Keys]]
-* [[Using Ctrl Key Bindings]]
+* [[Ctrl Key Bindings]]
 
 ### Plugins
 
