@@ -19,4 +19,4 @@ Once you've created visual selections in select mode, you can issue actions with
 
 If you press *Esc* once after having created select mode selections, you will switch to normal mode, but the visual selections will remain. If you press *Esc* a second time, the visual selections will be collapsed, but multiple carets won't be destroyed. It takes three presses of *Esc* to collapse visual selections created in select mode and destroy the corresponding multiple carets. This behavior is more useful than it appears to be.
 
-Actions performed in select mode cannot be repeated (.).
+Actions performed in select mode cannot be repeated with <kbd>.</kbd>.
