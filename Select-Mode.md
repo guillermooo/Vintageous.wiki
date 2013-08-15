@@ -17,6 +17,6 @@ Select mode is unlike other modes in Vintageous.
 
 Once you've created visual selections in select mode, you can issue actions without changing modes; Vintageous will assume you are operating in visual mode.
 
-If you press *Esc* once after having created select mode selections, you will switch to normal mode, but the visual selections will remain. If you press *Esc* a second time, the visual selections will be collapsed, but multiple carets won't be destroyed. It takes three presses of *Esc* to collapse visual selections created in select mode and destroy the corresponding multiple carets. This behavior is more useful than it appears to be.
+If you press <kbd>Esc</kbd> once after having created select mode selections, you will switch to normal mode, but the visual selections will remain. If you press <kbd>Esc</kbd> a second time, the visual selections will be collapsed, but multiple carets won't be destroyed. It takes three presses of <kbd>Esc</kbd> to collapse visual selections created in select mode and destroy the corresponding multiple carets. This behavior is more useful than it appears to be.
 
 Actions performed in select mode cannot be repeated with <kbd>.</kbd>.
