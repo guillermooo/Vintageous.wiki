@@ -1,5 +1,3 @@
-### Building the Project
-
 To build the *Vintageous.sublime-package*, you can run the *builder.py* script
 like this:
 
