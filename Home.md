@@ -1,5 +1,3 @@
-**THIS DOCUMENTATION IS A WORK IN PROGRESS.**
-
 # Table of Contents
 
 ### How to Use
