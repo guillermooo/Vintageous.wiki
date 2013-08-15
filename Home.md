@@ -5,8 +5,8 @@
 ### How to Use
 
 * [[Select Mode|Select Mode]]
-* [[Virtual Current Directory|Current Directory]]
-* [[Command-line Movement Keys|Command-line keys]]
+* [[Virtual Current Directory]]
+* [[Command-line Movement Keys]]
 
 ### Plugins
 
