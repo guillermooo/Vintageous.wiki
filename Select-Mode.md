@@ -5,11 +5,11 @@ Select mode is a non-standard mode that exposes a distinctive feature of Sublime
 
 | Key Sequence    | Command                                                   |
 |-----------------|-----------------------------------------------------------|
-| gh              | Enter select mode                                         |
-| j               | Add selection                                             |
-| k               | Remove selection                                          |
-| l               | Skip current selection                                    |
-| A               | Select all instances                                      |
+| <kbd>gh</kbd>   | Enter select mode                                         |
+| <kbd>j</kbd>    | Add selection                                             |
+| <kbd>k</kbd>    | Remove selection                                          |
+| <kbd>l</kbd>    | Skip current selection                                    |
+| <kbd>A</kbd>    | Select all instances                                      |
 
 ### Using Select Mode
 
