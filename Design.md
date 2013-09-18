@@ -1,22 +1,18 @@
-# Design Overview
-
-**THIS DOCUMENT IS A DRAFT**
-
-## Introduction
+### Introduction
 
 Vintageous provides a Vim emulation layer on top of the Sublime Text api.
 
-## Lifecycle of Vim Commands under Vintageous
+### Lifecycle of Vim Commands under Vintageous
 
-Vintageous keeps collecting user input via key strokes until it can build a
-runnable command. When a runnable command is available, it's passed to a command
-runner as a JSON dictionary.
+Vintageous keeps collecting user input via key bindings until it can build a
+runnable command. When a runnable command is available, it is passed to a
+command runner as a JSON dictionary.
 
-Collecting command data from the user and running the command data are the core
-tasks Vintageous does, but there's other support steps we'll talk about in more
-detail later.
+Collecting command data from the user and running said command data are the
+core tasks Vintageous performs, but there's other support steps (more on that
+later).
 
-## Key Components
+### Key Components
 
 The current design has three key components:
 
@@ -24,55 +20,76 @@ The current design has three key components:
 `CmdData` (living in *vi/cmd_data.py*): A Sublime Text-friendly representation of a command's data.
 `ViRun` (living in *run.py*): Executes runnable commands.
 
-At a very high level, this would be the life-cycle of a command, starting from a clean state:
+At a very high level,	 this would be the life-cycle of a command, starting from a clean state:
 
 * User presses `d` (to request Vim delete command).
-
-VintageState captures the action name in its `.action` property.
-
+* [`VintageState` captures the action name in its `.action` property.]
 * User presses `2` (to request a count on the following motion).
-
-Vintage captures the (motion) count in its `.motion_count` property.
-
-After these two key presses, our command is still incomplete.
-
+* [Vintage captures the (motion) count in its `.motion_count` property.]
+* [At this point, our command is still incomplete.]
 * User presses `w` (to request a 'move by words' motion).
+* [`VintageState` captures the motion name in its `.motion` property.]
 
-VintageState captures the motion name in its .motion property.
+At this point, `VintageState` finally holds a runnable command: `d2w`. It's
+now time to run it, but before we see how that's done, here's a couple of
+important notes about `VintageState`:
 
-At this point, VintageState finally holds a runnable command: `d2w`.
+The interaction between the user and `VintageState` has been possible thanks to
+the key bindings defined in *./Default.sublime-keymap*. Contexts play a crucial
+part here to provide commands with mode awareness (*./vi/contexts.py*).
 
-### How does `VintageState` know now that it must stop accepting input and run the command?
+Also, it's worth noting that the Sublime Text settings api is used to persist
+the vast majority of `VintageState`'s data. The settings abstraction for
+Vintage can be found in *./vi/settings.py*.
 
-The short verions is that, after some critical steps above, `VintageState.eval()` has been called by two supporting commands, namely `SetAction` and `SetMotion`, whose only purpose is to update `VintageState` and run its `.eval()` method.
+#### How does `VintageState` know now that it must stop accepting input and run the command?
+
+In short, after some critical steps above, `VintageState.eval()` has been
+called by two supporting commands, namely `SetAction` and `SetMotion`, whose
+only purpose is to update `VintageState` and run its `.eval()` method.
 
 In each call, if `.eval()` finds `VintageState` needs further user input, it
-does nothing. By contrast, if it finds a runnable command, it delegates its execution to `ViRun`,
-passing it all collected data as a JSON dictionary, as required by Sublime Text commands.
+does nothing. By contrast, if it finds a runnable command, it delegates its
+execution to `ViRun`, passing it all collected data as a JSON dictionary, as
+required by Sublime Text commands.
 
-Therefore, a more accurate description of the program's flow is conceptually as follows:
+Therefore, a more accurate description of the program's flow is conceptually
+as follows (in pseudocode):
 
-    [key press: d] => SetAction('d') => [key press: 2] => ViPushDigit('2') => [key press: w] => SetMotion('w') => ViRun(CmdData('d2w'))
+```
+    [key press: d]
+    SetAction('d')
+    [key press: 2]
+    ViPushDigit('2')
+    [key press: w]
+    SetMotion('w')
+    ViRun(CmdData('d2w'))
+````
 
-### How is 'd2w' translated into a command that deletes two words?
+Determining when a command is ready to be run is especially tricky for commands
+accepting arbitrary input, such as `f` or `r`. In such cases, further processing
+must be done, both in `VintageState` (managing input parsers and a state of
+readiness to collect data) and the supporting code in *./vi/inputs.py*.
+
+#### How is 'd2w' translated into a command that deletes two words?
 
 Parsing `VintageState`'s captured input is `VintageState.eval()`'s job.
 `.eval()` will create a `CmdData` instance and update it with parsed cout, action
 and motion data. The motion and action parsers can be found in *vi/actions.py*
 and *vi/motions.py*, respectively.
 
-### How does Vintageous run a complete `CmdData` instance?
+#### How does Vintageous run a complete `CmdData` instance?
 
 That's where `ViRun` comes in. It takes a `CmdData` instance (a dictionary
 subclass) and inspects its values to drive the running of the command.
 
-### Warning
+#### Warning
 
 We've left out quite a few details, and Sublime Text imposes some rigid
 restrictions that Vintageous must work around. While the above should enable
 you to grasp the inner workings of Vintageous, it isn't the full story.
 
-## How do I implement a new command?
+### How do I implement a new command?
 
 Most commands are pretty straight-forward to implement in three steps:
 
