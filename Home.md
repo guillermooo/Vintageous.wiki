@@ -21,6 +21,7 @@
 #### OS X Lion
 
 * [[Holding down a key like 'j' does not repeat the command|Repeat Motion]]
+* [[Resetting Vintageous|Reset]]
 
 ### Technical
 
