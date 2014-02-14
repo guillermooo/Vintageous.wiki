@@ -19,7 +19,8 @@ Select mode in Vintageous is not the same as select mode in Vim, and should prob
 Select mode is unlike other modes in Vintageous.
 
 Once you've created visual selections in select mode, you must return to insert mode by pressing <kbd>i</kbd> in order to edit text.
+Once in insert mode, you can switch to normal mode, etc.
 
-If you press <kbd>Esc</kbd> while in select mode, you will return to normal mode.
+If you press <kbd>Esc</kbd> while in select mode, you will return to normal mode, but multiple carets won't be destroyed. If you press <kbd>Esc</kbd> a second time, you will be left with one single caret in normal mode.
 
-Actions performed in select mode cannot be repeated with <kbd>.</kbd>.
+Actions performed in select mode cannot be repeated with <kbd>.</kbd>. Or perhaps they can, I'm not sure.
