@@ -18,10 +18,15 @@
 
 ### Troubleshooting
 
+#### General
+
+* [[Reporting Bugs]]
+* [[Basic Debugging]]
+* [[Resetting Vintageous|Reset]]
+
 #### OS X Lion
 
 * [[Holding down a key like 'j' does not repeat the command|Repeat Motion]]
-* [[Resetting Vintageous|Reset]]
 
 ### Technical
 
