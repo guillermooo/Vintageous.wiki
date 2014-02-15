@@ -23,7 +23,7 @@ A few tips to writing useful bug reports, if you're in the mood:
 
 #### Check the debugging topic
 
-It's [[Basic Debugging|here]].
+It's [[here|Basic Debugging]].
 
 
 #### Don't -- Fix it yourself!
