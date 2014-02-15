@@ -68,7 +68,7 @@ Some pieces of useful info you can give:
 - Platform
 - Sublime Text 3 version
 - Vintageous version
-- Installed via Package Control or manuall?
+- Installed via Package Control or manually?
 
 Try to explain step by step what you are doing first (*every* step), then
 explain what happens that is wrong and what you'd expected instead. Don't
