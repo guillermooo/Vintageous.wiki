@@ -9,7 +9,7 @@ Here are examples of rather unactionable summary lines:
 
 You get the idea. Those assertions are too vague and, even if they were true,
 they don't help at all in diagnosing the issue. If you take the time to write
-a bug report because you want the problem fixed, so you might as well provide
+a bug report because you want a problem fixed, so you might as well provide
 as much useful information as possible to pin it down.
 
 If you're posting a feature request, try to link to the relevant Vim
@@ -72,7 +72,7 @@ Some pieces of useful info you can give:
 
 Try to explain step by step what you are doing first (*every* step), then
 explain what happens that is wrong and what you'd expected instead. Don't
-simply say that you can't move a line down. Say that pressing the *j* key
+simply say that you can't move a line down. Say that pressing the <kbd>j<kbd> key
 won't move a line down in visual mode, if that's the case.
 
 Include logs if possible.
