@@ -23,6 +23,7 @@
 * [[Reporting Bugs]]
 * [[Basic Debugging]]
 * [[Resetting Vintageous|Reset]]
+* [[Disabling Vintageous for Specific Views|Disabling]]
 
 #### OS X Lion
 

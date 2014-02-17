@@ -13,6 +13,7 @@ Select mode in Vintageous is not the same as select mode in Vim, and should prob
 | <kbd>l</kbd>    | Skip current selection                                    |
 | <kbd>A</kbd>    | Select all instances                                      |
 | <kbd>i</kbd>    | Enter visual mode (preserving selections)                 |
+| <kbd>J</kbd>    | Clear multiple selections and enter normal mode           |
 
 ### Using Select Mode
 
