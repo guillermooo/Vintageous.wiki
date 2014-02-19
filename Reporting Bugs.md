@@ -21,7 +21,7 @@ won't improve the situation.
 Here's a few tips on writing useful bug reports —if you're in the mood:
 
 
-#### Don't -- Fix it yourself!
+#### Don't — Fix it yourself!
 
 Vintageous is open source. If you hit a bug, you can send a pull request and
 kill two birds with one stone. But if you can't for whatever reason, a bug
