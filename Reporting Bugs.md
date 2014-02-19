@@ -40,7 +40,6 @@ don't necessarily play well with each other.
 
 While Vintageous tries its best to be non-intrusive, by nature uses nearly
 *all* of the keys in your keyboard, so it's pretty intrusive to begin with.
-Lastly ---and above all--- thank you for helping make Vintageous better!
 
 Also, check the [[debugging topic|Basic Debugging]].
 
