@@ -1,24 +1,31 @@
-Bug reports are always welcome. Having said that, they come in useful and
-less useful flavors. The summary line often suffices to make a good guess.
-Here are examples of rather unactionable summary lines:
+Bug reports are always welcome. That said, they come in useful and less useful
+flavors. A quick glance at the summary line often suffices to make a good
+guess. These are examples of unactionable bug descriptions:
 
-* Vintageous broke everything in my life
-* The end is nigh
-* 2.9 ruined my marriage
 * Nothing works
+* Vintageous broke everything in my life
+* 2.9 ruined my marriage
+* The end is nigh
 
-You get the idea. Those assertions are too vague and, even if they were true,
-they don't help at all in diagnosing the issue. If you take the time to write
-a bug report because you want a problem fixed, so you might as well provide
-as much useful information as possible to pin it down.
+You get the idea. Assertions like that are vague and  —even if they were true—
+they don't help diagnose the issue. If you are taking the time to write
+a bug report because you want a problem fixed, make an effort to provide as
+much useful information as possible.
 
-If you're posting a feature request, try to link to the relevant Vim
-documentation pages.
+Similarly, if you're posting a feature request, try to link to the relevant
+Vim documentation pages.
 
-Without question, Vintageous may be at fault many times and severly so, but a
-poor bug report won't improve the situation.
+Vintageous will be at fault many times and severly so, but a poor bug report
+won't improve the situation.
 
-A few tips to writing useful bug reports, if you're in the mood:
+Here's a few tips on writing useful bug reports —if you're in the mood:
+
+
+#### Don't -- Fix it yourself!
+
+Vintageous is open source. If you hit a bug, you can send a pull request and
+kill two birds with one stone. But if you can't for whatever reason, a bug
+report is great too.
 
 
 #### Check the debugging topic
@@ -26,58 +33,57 @@ A few tips to writing useful bug reports, if you're in the mood:
 It's [[here|Basic Debugging]].
 
 
-#### Don't -- Fix it yourself!
-
-Vintageous is open source. If you hit a bug, you can send a pull request
-and kill two birds with one stone.
-
-If you can't for whatever reason, a bug report is great too.
-
-
 #### Make sure that Vintageous is indeed the source of the problem
 
-Sublime Text is extremely extensible and you might be using a dozen plugins
-that don't necessarily play well with each other.
+Sublime Text is extremely extensible and you may be using a dozen plugins that
+don't necessarily play well with each other.
 
-Vintageous tries its best to be non-intrusive, but by nature uses nearly *all*
-of the keys in your keyboard, so it's pretty intrusive no matter what.
+While Vintageous tries its best to be non-intrusive, by nature uses nearly
+*all* of the keys in your keyboard, so it's pretty intrusive to begin with.
+Lastly ---and above all--- thank you for helping make Vintageous better!
+
+Also, check the [[debugging topic|Basic Debugging]].
 
 
-#### Make sure again that Vintageous is the source of the problem
+#### Make sure again that Vintageous is indeed the source of the problem
 
 It's best to repeat ad lib until some certainty starts to form around the
-issue's origin.
+root of the issue'.
+
+Also, check the [[debugging topic|Basic Debugging]].
 
 
-#### One separate report for each separate problem
+#### One report, one issue
 
-Simple as that.
+As simple as that. And that statement is reverible too.
 
 
-#### Use the summary line to describe the essence of the problem
+#### Describe the essence of the problem in the summary line
 
 *Cursor keys won't work after update (OS X)* is better than *Update breaks
 Vintageous for OS X*. Different people use Vintageous in different ways, so
-don't assume the way you use Vintageous is the only one -- be precise.
+don't assume the way you use Vintageous is the only one. Pack as much
+information in the summary line as possible. Be precise.
 
 
-####  Give details and exact steps to replicate the problem in the body
+#### Give details and exact steps to replicate the problem in the body
 
-Some pieces of useful info you can give:
+Standard pieces of information you can give:
 
-- Platform
+- OS version
 - Sublime Text 3 version
 - Vintageous version
-- Installed via Package Control or manually?
+- Installed via Package Control or manually
+- Logs
 
-Try to explain step by step what you are doing first (*every* step), then
-explain what happens that is wrong and what you'd expected instead. Don't
-simply say that you can't move a line down. Say that pressing the <kbd>j</kbd> key
-won't move a line down in visual mode, if that's the case.
+Explain step by step what you are doing (*every* step), then explain what
+happens and what you'd expected instead. Don't simply say that you can't move
+a line down. Say that pressing the <kbd>j</kbd> key won't move a line down in
+visual mode, if that's the case.
 
-Include logs if possible.
+Also, there's nothing wrong with laconic bug reports if they manage to convey
+all necessary information.
 
-Also, there's nothing wrong with short or even one line bug reports if it's
-enough to convey all necessary information.
+Lastly —and above all— thank you for helping make Vintageous better!
 
-Lastly, and above all, thank you for helping make Vintageous better!
+Oh, I almost forgot, and check the [[debugging topic|Basic Debugging]]. ;-)
