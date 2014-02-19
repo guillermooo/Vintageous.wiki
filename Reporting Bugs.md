@@ -47,14 +47,14 @@ Also, check the [[debugging topic|Basic Debugging]].
 #### Make sure again that Vintageous is indeed the source of the problem
 
 It's best to repeat ad lib until some certainty starts to form around the
-root of the issue'.
+root of the issue.
 
 Also, check the [[debugging topic|Basic Debugging]].
 
 
 #### One report, one issue
 
-As simple as that. And that statement is reverible too.
+As simple as that. And that statement is reversible too.
 
 
 #### Describe the essence of the problem in the summary line
@@ -85,4 +85,4 @@ all necessary information.
 
 Lastly —and above all— thank you for helping make Vintageous better!
 
-Oh, I almost forgot, and check the [[debugging topic|Basic Debugging]]. ;-)
+Oh, I almost forgot: check the [[debugging topic|Basic Debugging]]. ;-)
