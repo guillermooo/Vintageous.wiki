@@ -1,6 +1,6 @@
-Select mode is a non-standard mode that exposes a distinctive feature of Sublime Text: multitple selections.
+Select mode is a non-standard mode that exposes a distinctive feature of Sublime Text: multiple selections.
 
-Select mode in Vintageous is not the same as select mode in Vim, and should probably get a new name to avoid confusion.
+Select mode in Vintageous is not the same as [select mode in Vim](http://vimdoc.sourceforge.net/htmldoc/visual.html#Select-mode), and should probably get a new name to avoid confusion.
 
 ### Select Mode Commands
 
