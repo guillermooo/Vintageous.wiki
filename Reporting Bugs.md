@@ -7,7 +7,7 @@ guess. These are examples of unactionable bug descriptions:
 * 2.9 ruined my marriage
 * The end is nigh
 
-You get the idea. Assertions like that are vague and  —even if they were true—
+You get the idea. Assertions like that are vague and  — even if they were true —
 they don't help diagnose the issue. If you are taking the time to write
 a bug report because you want a problem fixed, make an effort to provide as
 much useful information as possible.
@@ -18,7 +18,7 @@ Vim documentation pages.
 Vintageous will be at fault many times and severly so, but a poor bug report
 won't improve the situation.
 
-Here's a few tips on writing useful bug reports —if you're in the mood:
+Here's a few tips on writing useful bug reports — if you're in the mood:
 
 
 #### Don't — Fix it yourself!
@@ -83,6 +83,6 @@ visual mode, if that's the case.
 Also, there's nothing wrong with laconic bug reports if they manage to convey
 all necessary information.
 
-Lastly —and above all— thank you for helping make Vintageous better!
+Lastly — and above all — thank you for helping make Vintageous better!
 
-Oh, I almost forgot: check the [[debugging topic|Basic Debugging]]. ;-)
+By the way, did I already ask you to check the [[debugging topic|Basic Debugging]]?
