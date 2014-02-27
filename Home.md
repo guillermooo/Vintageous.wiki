@@ -2,10 +2,12 @@
 
 ### How to Use
 
-* [[Select Mode|Select Mode]]
+* [[Select Mode]]
 * [[Virtual Current Directory]]
 * [[Command-line Movement Keys]]
 * [[Ctrl Key Bindings]]
+* [[Mappings]]
+* [[Configuration File]]
 
 ### Customization
 
@@ -25,7 +27,7 @@
 * [[Resetting Vintageous|Reset]]
 * [[Disabling Vintageous for Specific Views|Disabling]]
 
-#### OS X Lion
+#### OS X
 
 * [[Holding down a key like 'j' does not repeat the command|Repeat Motion]]
 
