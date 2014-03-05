@@ -1,7 +1,9 @@
 ### Windows
 
-1. Run `.\bin\Build.ps1`
-2. Copy `.dist\Vintageous.sublime-package` to your `Installed Packages` folder
+1. Create file '.sublime-package-dev' in your home directory with the following line:  
+global-win installed-packages _C:\Path\to\your\sublime\Installed Packages_  
+2. Run `.\bin\Build.ps1`
+3. Copy `.dist\Vintageous.sublime-package` to your `Installed Packages` folder
 
 ### Linux
 
