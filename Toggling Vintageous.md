@@ -30,4 +30,4 @@ Then create *Packages/User/Default.sublime-commands* and add this:
 ```
 
 This way, you'll be able to toggle Vintageous on and off easily from the
-Command Palette (*Ctrl+Shift+P*).
+Command Palette (<kbd>Ctrl+Shift+P</kbd>).
