@@ -26,7 +26,8 @@ Then create *Packages/User/Default.sublime-commands* and add this:
 ```json
 [
     { "caption": "Vintageous: Toggle", "command": "toggle_vintageous" }
-]```
+]
+```
 
 This way, you'll be able to toggle Vintageous on and off easily from the
 Command Palette (*Ctrl+Shift+P*).
