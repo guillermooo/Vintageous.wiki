@@ -21,10 +21,12 @@ class ToggleVintageous(sublime_plugin.WindowCommand):
         sublime.save_settings('Preferences.sublime-settings')
 ```
 
-Then assign it a key binding, like this:
+Then create *Packages/User/Default.sublime-commands* and add this:
 
 ```json
-	{ "keys": ["ctrl+k", "ctrl+o"], "command": "toggle_vintageous", "context": [{"key": "panel_visible", "operand": false}] }
-```
+[
+    { "caption": "Vintageous: Toggle", "command": "toggle_vintageous" }
+]```
 
-This way, you'll be able to toggle Vintageous on and off easily.
+This way, you'll be able to toggle Vintageous on and off easily from the
+Command Palette (*Ctrl+Shift+P*).
