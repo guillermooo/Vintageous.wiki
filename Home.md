@@ -26,7 +26,6 @@
 * [[Basic Debugging]]
 * [[Resetting Vintageous|Reset]]
 * [[Disabling Vintageous for Specific Views|Disabling]]
-* [[Ctrl-[ and Ctrl-c Not Working]]
 
 #### OS X
 
