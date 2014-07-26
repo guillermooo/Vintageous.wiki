@@ -2,10 +2,10 @@
 
 ### How to Use
 
-* [[Select Mode]]
+* [[Select Mode]] \(non-standard Vim mode\)
 * [[Virtual Current Directory]]
 * [[Command-line Movement Keys]]
-* [[Ctrl Key Bindings]]
+* [[Ctrl Key Bindings]] \(<kbd>Ctrl-C</kbd>, <kbd>Ctrl-Y</kbd>, etc.\)
 * [[Mappings]]
 * [[Configuration File]]
 
