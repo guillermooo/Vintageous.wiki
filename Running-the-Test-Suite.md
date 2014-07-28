@@ -3,7 +3,9 @@
 1. Clone this repository
 2. [[Build from Source|Building from Source]]
 3. Show console in Sublime Text (<kbd>Control-`</kbd>)
-4. From the command palette, run **Build: Test**.
+4. From the command palette (<kbd>Ctrl+Shift+P</kbd>), run one of:
+   - **Build: Vintageous - Test (All)**
+   - **Build: Vintageous - Test (This File Only)**
 
 #### Advanced Options
 
