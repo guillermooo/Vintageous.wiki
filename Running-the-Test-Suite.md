@@ -1,4 +1,4 @@
-#### Standard Way of Running Tests
+#### Basic
 
 1. Clone this repository
 2. [[Build from Source|Building from Source]]
@@ -6,7 +6,7 @@
    - **Build: Vintageous - Test (All)**
    - **Build: Vintageous - Test (This File Only)**
 
-#### Advanced Options
+#### Advanced
 
 Alternatively, you can invoke the tests directly from ST's console:
 
