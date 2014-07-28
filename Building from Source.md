@@ -1,3 +1,5 @@
+## Using the Command Line
+
 ### Windows
 
 1. Create file *.sublime-package-dev* in your `%USERPROFILE%` directory with the following line:  
@@ -14,6 +16,8 @@
 ### OS X
 
 See Linux section.
+
+## Using Sublime Text
 
 ### All
 
