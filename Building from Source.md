@@ -1,3 +1,13 @@
+### Using Sublime Text
+
+#### All
+
+You can build Vintageous using a build system:
+
+1. Open the project *Vintageous.sublime-project*
+2. In the main  menu, select **Tools → Build System → Vintageous**
+3. Press <kbd>F7</kbd>
+
 ### Using the Command Line
 
 #### Windows
@@ -17,10 +27,3 @@
 #### OS X
 
 See Linux section.
-
-### Using Sublime Text
-
-#### All
-
-Alternatively, you can run the build script as a build system by selecting
-**Tools | Build System | Vintageous** from the main menu, then pressing <kbd>F7</kbd>.
