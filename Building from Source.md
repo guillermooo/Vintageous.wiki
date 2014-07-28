@@ -18,4 +18,4 @@ See Linux section.
 ### All
 
 Alternatively, you can run the build script as a build system by selecting
-**Tools | Build System | Vintageous** from the main menu.
+**Tools | Build System | Vintageous** from the main menu, then pressing <kbd>F7</kbd>.
