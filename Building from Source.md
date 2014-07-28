@@ -8,6 +8,8 @@ You can build Vintageous using a build system:
 2. In the main  menu, select **Tools → Build System → Vintageous**
 3. Press <kbd>F7</kbd>
 
+On **Windows**, you will need to first configure your environment as explained further down.
+
 ### Using the Command Line
 
 #### Windows
