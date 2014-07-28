@@ -8,7 +8,8 @@
 ### Linux
 
 1. Run `./build.sh`
-2. Copy `.dist/Vintageous.sublime-package` to your `Installed Packages` folder
+
+`.dist/Vintageous.sublime-package` should be copied to your `Installed Packages` folder automatically.
 
 ### OS X
 
