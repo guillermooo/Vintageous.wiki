@@ -44,6 +44,8 @@
 
 **gg**
 
+**gD**
+
 ## Actions
 
 **&lt;Esc&gt;**
