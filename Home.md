@@ -13,6 +13,7 @@
 
 * [[Mapping 'jj' to 'Esc' in Insert Mode|Using jj instead of Esc]]
 * [[Command to Toggle Vintageous|Toggling Vintageous]]
+* [[Disabling Arrow Keys in Insert Mode]]
 
 ### Plugins
 
