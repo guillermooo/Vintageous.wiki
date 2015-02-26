@@ -14,7 +14,7 @@ Select mode in Vintageous is not the same as [select mode in Vim](http://vimdoc.
 | <kbd>A</kbd>    | Select all instances                                      |
 | <kbd>i</kbd>    | Enter visual mode (preserving selections)                 |
 | <kbd>J</kbd>    | Clear multiple selections and enter normal mode           |
-| <kbd>gH</kbd>   | After a search with `\` or `?`, select all matches.       |
+| <kbd>gH</kbd>   | After a search with `/` or `?`, select all matches.       |
 
 ### Using Select Mode
 
