@@ -16,6 +16,8 @@
 
 **/**
 
+&lt;count&gt; \#
+
 &lt;count&gt; \*
 
 &lt;count&gt; **^**
