@@ -24,9 +24,11 @@ This list is incomplete, if you find additions to make, please contribute by edi
 | Find n+1 char x behind cursor                         | `{n} T {x}` |
 | Repeat latest _f, F, t, or T_ in opposite direction   | `{n} ,` |
 | Repeat latest _f, F, t, or T_                         | `{n} ;` |
-| Search regex                                          | `/` |
-| Search regex forward                      | `#` |
-| Search regex backward                                 | `*` |
+| Search pattern                                        | `/` |
+| Search pattern forward                                | `#` |
+| Search pattern backward                               | `*` |
+| Go to next instance of searched pattern               | `n` |
+| Go to previous instance of searched pattern           | `N` |
 | Go to first char of line                              | `^` |
 | Go n lines downward to 1st non-blank char             | `{n} _` |
 | Go to end of line                                     | `$` |
