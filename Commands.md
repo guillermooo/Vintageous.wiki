@@ -18,10 +18,10 @@ This list is incomplete; if you find additions to make, please contribute by edi
 | Go to n+1 line from top of screen                     | `{n}H` |
 | Go to n-1 line from bottom of screen                  | `{n}L` |
 | Go to middle line of screen                           | `{n}M` |
-| Find n next char x ahead of cursor                    | `{n}f {x}` |
-| Find n char x behind cursor                           | `{n}F {x}` |
-| Find n-1 char x ahead of cursor                       | `{n}t {x}` |
-| Find n+1 char x behind cursor                         | `{n}T {x}` |
+| Find n next char x ahead of cursor                    | `{n}f{x}` |
+| Find n char x behind cursor                           | `{n}F{x}` |
+| Find n-1 char x ahead of cursor                       | `{n}t{x}` |
+| Find n+1 char x behind cursor                         | `{n}T{x}` |
 | Repeat latest _f, F, t, or T_ in opposite direction   | `{n},` |
 | Repeat latest _f, F, t, or T_                         | `{n};` |
 | Search pattern                                        | `/` |
@@ -32,7 +32,7 @@ This list is incomplete; if you find additions to make, please contribute by edi
 | Go to first char of line                              | `^` |
 | Go n lines downward to 1st non-blank char             | `{n}_` |
 | Go to EOL                                             | `$` |
-| Go BOL                                                | `0` |
+| Go to BOL                                             | `0` |
 | Move forward by words                                 | `{n}w` |
 | Move forward by word ends                             | `{n}e` |
 | Move backward by words                                | `{n}b` |
