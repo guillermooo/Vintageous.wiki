@@ -40,7 +40,7 @@ This list is incomplete; if you find additions to make, please contribute by edi
 | Move forward by big word ends                         | `{n}E` |
 | Move backward by big words                            | `{n}B` |
 | Go to BOF or to nth line                              | `{n}gg` |
-| Go EOF or to ntn line                                 | `{n}G` |
+| Go to EOF or to ntn line                              | `{n}G` |
 | Go to matching bracket or to n percent lines          | `{n}%` |
 | On a symbol, go to its declaration in active file     | `gd` |
 | On a symbol, go to its declaration in project         | `gD` |
