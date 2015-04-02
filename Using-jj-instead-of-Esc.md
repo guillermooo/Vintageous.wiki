@@ -3,7 +3,11 @@
 Add the following key binding to *Packages/User/Default.sublime-keymap*:
 
 ```json
-{ "keys": ["j", "j"], "command": "_enter_normal_mode", "args": {"mode": "mode_insert"}, "context": [{"key": "vi_insert_mode_aware"}] }
+[
+
+	{ "keys": ["j", "k"], "command": "_enter_normal_mode", "args": {"mode": "mode_insert"}, "context": [{"key": "vi_insert_mode_aware"}] },
+	
+]
 ```
 
 This key binding should work, but remapping keys while using Vintageous is generally speaking unsupported at present.
