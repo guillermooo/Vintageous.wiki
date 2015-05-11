@@ -11,6 +11,12 @@ sublime.log_input(True) # maybe
 That might help you ascertain whether Vintageous or another plugin is the one
 running a given command.
 
+#### SublimeREPL
+
+Sublime Text's built-in Python console does not support multiple lines
+of Python code. You can install sublimeREPL plugin, which supports
+multiple lines of Python code. After installed it, in control palette,
+type `sublimeREPL: Python - Sublime Text Console` to use it.
 
 #### Reverting Sublime Text
 
