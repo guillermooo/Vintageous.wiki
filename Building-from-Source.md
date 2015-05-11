@@ -22,7 +22,7 @@ On **Windows**, you will need to first configure your environment as explained f
 
 #### Linux
 
-1. Run `./build.sh`
+1. Run `cd bin; bash build.sh`
 
 `.dist/Vintageous.sublime-package` should be copied to your `Installed Packages` folder automatically.
 
