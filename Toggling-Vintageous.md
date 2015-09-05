@@ -1,6 +1,6 @@
 ### Command to Toggle Vintageous
 
-Put this command in *Packages/User/vintageous_toggler.py*:
+Put this command in *Packages/User/toggle_vintageous.py*:
 
 ```python
 import sublime
