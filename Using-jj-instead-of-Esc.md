@@ -16,3 +16,11 @@ Add the following key binding to *Packages/User/Default.sublime-keymap*:
 ```
 
 This key binding should work, but remapping keys while using Vintageous is generally speaking unsupported at present.
+
+
+Note that this will cause problems if you ever have to enter either of the following words:
+
+* avijja
+* Zulhijjah
+
+:wink:
