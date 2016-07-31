@@ -71,9 +71,8 @@ This list is incomplete; if you find additions to make, please contribute by edi
 | Substitute current line                               | `S` |
 | Delete n lines or chars, depending on motion, and start INSERT mode | `{n}c{m}` |
 | Delete from cursor to rest of line and start INSERT mode | `C` |
-| Delete current line and start INSET mode (Same as `S`)              | `cc` |
+| Delete current line and start INSERT mode (equivalent to `S`)       | `cc` |
 | Delete entire line                                    | `dd` |
-| __???__ useless?                                      | `ss` |
 | Combine previous line to current one                  | `J` |
 | Change n lines or chars to lowercase, depending on motion | `{n}gu{m}` |
 | Change n lines or chars to uppercase, depending on motion | `{n}gU{m}` |
