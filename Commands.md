@@ -52,16 +52,16 @@ This list is incomplete; if you find additions to make, please contribute by edi
 |:----------------------------------------------------- |:-----------------|
 | Switch to NORMAL mode                                 | `{ESC}` |
 | Switch to INSERT mode before cursor                   | `i` |
-| Switch to INSERT mode at the beginning of line        | `I` |
-| Switch to INSERT mode at the end of line              | `A` |
-| Switch to INSERT mode after cursor                    | `a` |
-| Insert line below                                     | `o` |
-| Insert line above                                     | `O` |
-| Switch to VISUAL mode                                 | `v` |
-| Switch to VISUAL LINE mode                            | `V` |
-| Switch to REPLACE mode                                | `R` |
+| Switch to INSERT mode at BOL                          | `I` |
+| Append, switch to INSERT at EOL                       | `A` |
+| Append, switch to INSERT mode after cursor            | `a` |
+| INSERT line below                                     | `o` |
+| INSERT line above                                     | `O` |
+| VISUAL mode                                           | `v` |
+| VISUAL LINE mode                                      | `V` |
+| REPLACE mode (type over existing)                     | `R` |
 | __???__                                               | `ctrl+r, = (enter expression; uses Python eval())` |
-| __???__                                               | `{n} i (repeat insert mode)` |
+| INSERT and repeat n times after ESCAPE              | `{n} i` |
 | Delete char forward                                   | `{n}x` |
 | Delete char backward                                  | `{n}X` |
 | Repeat last change                                    | `.` |
@@ -70,13 +70,13 @@ This list is incomplete; if you find additions to make, please contribute by edi
 | Delete to EOL                                         | `D` |
 | Substitute current caracter                           | `s` |
 | Substitute current line                               | `S` |
-| Delete n lines or chars, depending on motion, and start INSERT mode | `{n}c{m}` |
-| Delete from cursor to rest of line and start INSERT mode | `C` |
-| Delete current line and start INSERT mode (equivalent to `S`)       | `cc` |
-| Delete entire line                                    | `dd` |
-| Combine previous line to current one                  | `J` |
-| Change n lines or chars to lowercase, depending on motion | `{n}gu{m}` |
-| Change n lines or chars to uppercase, depending on motion | `{n}gU{m}` |
+| Change n lines or chars, depending on motion          | `{n}c{m}` |
+| Change from cursor to EOL                             | `C` |
+| Change line                                           | `cc` |
+| Delete line                                           | `dd` |
+| Combine next line to current one                      | `J` |
+| N lines or chars to lowercase, depending on motion    | `{n}gu{m}` |
+| N lines or chars to UPPERCASE, depending on motion    | `{n}gU{m}` |
 | Yank n lines or chars, depending on motion            | `{n}y{m}` |
 | Yank n entire lines down from cursor                  | `{n}yy` or `{n}Y` |
 | Paste n times from register after the cursor          | `{n}p` |
