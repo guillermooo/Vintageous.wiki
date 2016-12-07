@@ -31,6 +31,7 @@ This list is incomplete; if you find additions to make, please contribute by edi
 | Go to previous instance of searched pattern           | `N` |
 | Go to first char of line                              | `^` |
 | Go n lines downward to 1st non-blank char             | `{n}_` |
+| Go n lines upward to 1st non-blank char               | `{n}-` |
 | Go to EOL                                             | `$` |
 | Go to BOL                                             | `0` |
 | Move forward by words                                 | `{n}w` |
