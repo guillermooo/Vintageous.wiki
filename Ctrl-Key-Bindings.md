@@ -6,6 +6,10 @@ your *Packages/User/Preferences.sublime-settings*.
 
 |Command             | Keys|
 |--------------------|----:|
-|Redo                |`^ + r`|
-|Increment number    |`^ + a`|
-|Decrement number    |`^ + x`|
+|Redo                |`^  r`|
+|Increment number    |`^  a`|
+|Decrement number    |`^  x`|
+|Up (half view)       |`^  u`|
+|Down (half view)     |`^  d`|
+|Forward (full view)  |`^  f`|
+|Backward (full view) |`^  b`|
