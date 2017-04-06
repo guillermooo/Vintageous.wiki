@@ -14,7 +14,7 @@ Add the following key binding to *Packages/User/Default.sublime-keymap*:
     }
 ]
 ```
-
+Alternatively, if you prefer to use Ctrl+[, then replace "j", "j" above with "ctrl+[".
 This key binding should work, but remapping keys while using Vintageous is generally speaking unsupported at present.
 
 
